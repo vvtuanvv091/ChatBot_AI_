@@ -8,14 +8,46 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/ChatBot_AI.styles.css" asp-append-version="true" />
+    <style>
+        /* Reset cho full-height layout */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Không cho body scroll, để từng page tự scroll bên trong */
+        }
+
+        /* Navbar ẩn khi page yêu cầu fullscreen (thêm class vào ViewData) */
+        body.hide-nav #site-navbar { display: none !important; }
+        body.hide-nav #site-body  { height: 100vh; padding: 0; }
+
+        #site-navbar {
+            flex-shrink: 0;
+        }
+
+        /* Body wrapper: flex column chiếm full viewport */
+        #site-body {
+            height: calc(100vh - 57px); /* 57px = chiều cao navbar Bootstrap mặc định */
+            overflow: hidden;
+            padding: 0;
+        }
+
+        /* Khi có navbar, content bên trong không bị tràn */
+        .layout-fullpage {
+            height: 100%;
+            overflow: hidden;
+        }
+    </style>
 </head>
-<body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+<body class="@(ViewData["FullPage"] != null ? "hide-nav" : "")">
+
+    <!-- NAVBAR - ẩn tự động nếu page set ViewData["FullPage"] = true -->
+    <header id="site-navbar">
+        <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow">
             <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">ChatBot_AI</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">web_doc_truyen_Co_ban</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
@@ -26,23 +58,22 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                         </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Account" asp-action="Logout">LogOut</a>
+                        </li>
                     </ul>
-                    <partial name="_LoginPartial" />
                 </div>
             </div>
         </nav>
     </header>
-    <div class="container">
-        <main role="main" class="pb-3">
+
+    <!-- BODY CONTENT -->
+    <div id="site-body">
+        <div class="layout-fullpage">
             @RenderBody()
-        </main>
+        </div>
     </div>
 
-    <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2026 - ChatBot_AI - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-        </div>
-    </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>

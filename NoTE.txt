@@ -1,0 +1,4 @@
+﻿Sessin đăng ký 
+login bằng cookie đang load vào 
+logout indentiity sẵn
+dùng cookie lưu chat services

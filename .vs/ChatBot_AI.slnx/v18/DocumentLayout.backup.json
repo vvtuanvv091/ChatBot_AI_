@@ -3,56 +3,52 @@
   "WorkspaceRootPath": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\services\\ichat_services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:services\\ichat_services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\dto\\sendmessagerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:dto\\sendmessagerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\dto\\sendmessageresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:dto\\sendmessageresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\data\\studentaiassistantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:data\\studentaiassistantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F3DD41DD-F7D0-402C-B997-AE68F51C70B6}|ChatBot_AI.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|d:\\tai_lieu_bi_mat\\chatbot_ai\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF2A8F7-CEA5-9BF3-E94F-5EA1F7B85E3D}|ChatBot_AI.csproj|solutionrelative:controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,180 +58,164 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-17T17:01:58.021Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-17T17:01:44.345Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-17T16:54:24.407Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Account\\Register.cshtml",
-              "RelativeToolTip": "Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwDgAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-17T16:47:27.389Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-17T16:42:12.78Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "DTO\\RegisterDto.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\RegisterDto.cs",
-              "RelativeToolTip": "DTO\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T16:31:10.339Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T14:57:06.307Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAmwAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T13:54:38.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwFMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T14:02:59.011Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "StudentAiassistantDbContext.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Data\\StudentAiassistantDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\StudentAiassistantDbContext.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Data\\StudentAiassistantDbContext.cs",
-              "RelativeToolTip": "Data\\StudentAiassistantDbContext.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T13:54:18.611Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-17T13:32:59.509Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T12:53:32.631Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Dockerfile",
-              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Dockerfile",
-              "RelativeDocumentMoniker": "Dockerfile",
-              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Dockerfile",
-              "RelativeToolTip": "Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-06-17T12:57:28.723Z",
+              "DocumentIndex": 3,
+              "Title": "SendMessageRequestDto.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\SendMessageRequestDto.cs",
+              "RelativeDocumentMoniker": "DTO\\SendMessageRequestDto.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\SendMessageRequestDto.cs",
+              "RelativeToolTip": "DTO\\SendMessageRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T11:26:09.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-18T13:57:32.157Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SendMessageResponseDto.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\SendMessageResponseDto.cs",
+              "RelativeDocumentMoniker": "DTO\\SendMessageResponseDto.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\DTO\\SendMessageResponseDto.cs",
+              "RelativeToolTip": "DTO\\SendMessageResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T11:26:14.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IChat_Services.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Services\\IChat_Services.cs",
+              "RelativeDocumentMoniker": "Services\\IChat_Services.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Services\\IChat_Services.cs",
+              "RelativeToolTip": "Services\\IChat_Services.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T11:24:52.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Chat\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Chat\\Index.cshtml",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Chat\\Index.cshtml",
+              "RelativeToolTip": "Views\\Chat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8CAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T15:28:31.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\HUB\\ChatHub.cs",
+              "RelativeDocumentMoniker": "HUB\\ChatHub.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\HUB\\ChatHub.cs",
+              "RelativeToolTip": "HUB\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T13:20:57.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "Services\\ChatService.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Services\\ChatService.cs",
+              "RelativeToolTip": "Services\\ChatService.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAwwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T13:48:19.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv1IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T13:55:19.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T13:48:12.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T13:55:17.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:44:28.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChatController.cs",
+              "ToolTip": "D:\\tai_lieu_bi_mat\\ChatBot_AI\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T13:13:22.017Z"
             }
           ]
         }
